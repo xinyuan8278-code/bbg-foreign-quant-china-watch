@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>彭博 · 外资量化与中国业务监测</title>
+<meta name="description" content="仅抓取 bloomberg.com 域内关于外资量化机构与中国业务的新闻，按五关键词桶三档分类，滚动 30 天窗口，每期归档。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23C8102E'/%3E%3Ctext x='16' y='23' font-size='19' font-family='Georgia,serif' fill='%23fff' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="topbar"></div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <h1>彭博 · 外资量化与中国业务监测<span class="dot">.</span></h1>
+      <p>信源限定 bloomberg.com ｜ 滚动 30 天窗口 ｜ 五关键词桶判定，命中 ≥2 即入池</p>
+    </div>
+    <nav class="tabs">
+      <a href="index.html" class="on">最新一期</a>
+      <a href="archive.html">归档</a>
+    </nav>
+  </div>
+</header>
+
+<section class="metastrip">
+  <div class="wrap">
+    <div class="stat"><div class="k">最近扫描</div><div class="v" id="m-scan">—</div></div>
+    <div class="stat"><div class="k">覆盖窗口</div><div class="v" id="m-window" style="font-size:15px;font-weight:600;">—</div></div>
+    <div class="stat"><div class="k">本期入池</div><div class="v" id="m-total">—</div></div>
+    <div class="stat"><div class="k">强命中</div><div class="v red" id="m-strong">—</div></div>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="lede">
+    <span class="tag">本期结论</span>
+    <p id="lede-text">加载中…</p>
+  </div>
+
+  <div class="filters" id="filters"></div>
+  <div class="list" id="list"></div>
+
+  <p class="note">
+    口径说明：强命中 = （量化 或 外资）且 中国；政策侧 = 监管 且 中国，但无量化/外资；边缘 = 主体为中国香港/中国台湾或纯宏观、无机构行为；背景 = 量化行业但与中国无关，不展开。<br>
+    正文内容仅取彭博标题与导语，不译写、不推测；正文付费墙无法抓取时标注“仅标题”。本页为人工/自动检索的索引，非彭博官方发布。
+  </p>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© <span id="y">2026</span> 内部研究索引 · 仅供华泰期货内部参考</span>
+    <span><a href="archive.html">查看历史归档</a></span>
+  </div>
+</footer>
+
+<script src="data.js"></script>
+<script src="assets/app.js"></script>
+<script>
+(function () {
+  var D = window.SCAN_DATA;
+  if (!D) { document.getElementById('lede-text').textContent = '数据未加载。'; return; }
+  var items = D.items || [];
+  var meta = D.meta || {};
+  var c = window.Site.counts(items);
+
+  document.getElementById('m-scan').textContent = window.Site.niceDate(meta.scanDate) || '—';
+  document.getElementById('m-window').textContent = (meta.windowStart && meta.windowEnd)
+    ? meta.windowStart.replace(/-/g, '.') + ' – ' + meta.windowEnd.replace(/-/g, '.') : '滚动 30 天';
+  document.getElementById('m-total').innerHTML = c.total + ' <small>条</small>';
+  document.getElementById('m-strong').innerHTML = c.strong + ' <small>条</small>';
+  document.getElementById('lede-text').textContent = D.summary || '—';
+  document.getElementById('y').textContent = new Date().getFullYear();
+
+  var listEl = document.getElementById('list');
+  var fEl = document.getElementById('filters');
+  window.Site.renderFilters(fEl, items, 'all', function (k) {
+    window.Site.renderList(listEl, items, k);
+  });
+  window.Site.renderList(listEl, items, 'all');
+})();
+</script>
+</body>
+</html>

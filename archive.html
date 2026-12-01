@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>归档 · 彭博外资量化与中国业务监测</title>
+<meta name="description" content="历次扫描归档，按月份分组，点击任意一期展开该期全部条目。">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23C8102E'/%3E%3Ctext x='16' y='23' font-size='19' font-family='Georgia,serif' fill='%23fff' text-anchor='middle'%3EB%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<div class="topbar"></div>
+
+<header class="site">
+  <div class="wrap">
+    <div class="brand">
+      <h1>归档 · 历次扫描<span class="dot">.</span></h1>
+      <p>每一期独立快照，点击展开该期全部条目与当次结论</p>
+    </div>
+    <nav class="tabs">
+      <a href="index.html">最新一期</a>
+      <a href="archive.html" class="on">归档</a>
+    </nav>
+  </div>
+</header>
+
+<section class="metastrip">
+  <div class="wrap">
+    <div class="stat"><div class="k">已归档</div><div class="v" id="a-count">—</div></div>
+    <div class="stat"><div class="k">累计条目</div><div class="v" id="a-items">—</div></div>
+    <div class="stat"><div class="k">最近一期</div><div class="v" id="a-latest" style="font-size:15px;font-weight:600;">—</div></div>
+  </div>
+</section>
+
+<main class="wrap" style="padding-top:8px;">
+  <div id="arc-list"><div class="empty">载入中…</div></div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© <span id="y">2026</span> 内部研究索引 · 仅供华泰期货内部参考</span>
+    <span><a href="index.html">返回最新一期</a></span>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+<script src="assets/archive.js"></script>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
