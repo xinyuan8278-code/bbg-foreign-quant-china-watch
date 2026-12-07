@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-01T11:19:01+08:00",
+  "generatedAt": "2026-12-07T12:56:42+08:00",
   "items": [
+    {
+      "date": "2026-12-07",
+      "windowStart": "2026-11-07",
+      "windowEnd": "2026-12-07",
+      "total": 8,
+      "strong": 1,
+      "policy": 1,
+      "edge": 2,
+      "background": 4,
+      "summary": "本期仍无外资机构在华扩张动作：中国下调融资保证金至 80% 托底，外资 11 月创纪录抛售台股，亚洲 HFT 把增量放在新加坡。",
+      "file": "archive/2026-12-07.js"
+    },
     {
       "date": "2026-12-01",
       "windowStart": "2026-11-01",

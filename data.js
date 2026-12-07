@@ -1,110 +1,68 @@
 /* 当期数据 · 由自动化任务每次运行后覆盖；请勿手工改结构，只换值 */
 window.SCAN_DATA = {
   "meta": {
-    "scanDate": "2026-12-01",
-    "windowStart": "2026-11-01",
-    "windowEnd": "2026-12-01",
-    "updatedAt": "2026-12-01T11:20:00+08:00",
-    "counts": { "total": 14, "strong": 4, "policy": 5, "edge": 4, "background": 1 }
+    "scanDate": "2026-12-07",
+    "windowStart": "2026-11-07",
+    "windowEnd": "2026-12-07",
+    "updatedAt": "2026-12-07T12:56:34+08:00",
+    "counts": { "total": 8, "strong": 1, "policy": 1, "edge": 2, "background": 4 }
   },
-  "summary": "11 月是外资量化在中国的“存量维持月”：制度端继续收紧、本土量化全年转亏、资金端靠国家队托底，没有一条外资机构增员扩张。",
+  "summary": "本期仍无外资机构在华扩张动作：中国下调融资保证金至 80% 托底，外资 11 月创纪录抛售台股，亚洲 HFT 把增量放在新加坡。",
   "items": [
     {
-      "date": "2026-11-06",
-      "title": "China Quants Swing to Losses for Year After October Tech Selloff",
-      "gist": "六类多头策略 10 月单月均跌超 10%，全年累计转亏至少 6%；市场中性产品单月 -3%~-5%（招商期货数据）。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-06/china-quants-swing-to-losses-for-year-after-october-tech-selloff-csi300",
-      "tier": "strong"
-    },
-    {
-      "date": "2026-11-08",
-      "title": "AI Slump Revives Asia's Forgotten Trades From China to India",
-      "gist": "AI 交易瓦解后资金重估亚洲配置：Lotus Asset Management 做多港股期货，Aberdeen 看好中国科技股。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-08/ai-slump-revives-asia-s-forgotten-trades-from-china-to-india",
-      "tier": "strong"
-    },
-    {
-      "date": "2026-11-11",
-      "title": "CICC Team Seeks Global Investors for $500 Million Fund of Hedge Funds on China Revival",
-      "gist": "中金首只对外募集的 FOHF，目标 5 亿美元，以大中华与亚太股票策略为核心，最快本月启动。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-11/cicc-team-seeks-investors-for-500-million-fund-of-hedge-funds-on-china-revival",
-      "tier": "strong"
-    },
-    {
-      "date": "2026-11-14",
-      "title": "What Surprises Foreign CEOs About Doing Business in China",
-      "gist": "受访欧美 CEO 称最大冲击是中国创新与执行的速度，而非文化差异；Pernod Ricard 称“节奏惊人”。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-14/what-surprises-us-european-ceos-most-about-doing-business-in-china",
-      "tier": "strong"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Nigeria-Focused OPay Said to Halt US IPO After China Inquiry",
-      "gist": "中国监管问询致 OPay 在定价数小时后叫停 3 亿美元美股 IPO；公司在华无业务、无收入。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-04/africa-focused-opay-is-said-to-halt-us-ipo-after-china-inquiry",
-      "tier": "policy"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "China's National Team Ramps Up ETF Buying to Record High",
-      "gist": "截至 11/6 一周，国家队常交易的 9 只 ETF 净流入超 1560 亿元，创单周纪录，超过 2025 年 4 月关税战水平。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-09/china-s-national-team-ramps-up-etf-buying-to-record-high",
-      "tier": "policy"
-    },
-    {
-      "date": "2026-11-16",
-      "title": "PBOC Drains Medium-Term Funds in Warning Sign to Easing Bets",
-      "gist": "央行五个月来首次通过中期工具净回笼资金，本月合计净抽 3000 亿元，向押注宽松的交易员示警。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-16/pboc-withdraws-medium-term-funds-in-warning-sign-to-easing-bets",
-      "tier": "policy"
-    },
-    {
       "date": "2026-11-17",
-      "title": "China's Buyback Push Struggles to Put a Floor Under Stocks",
-      "gist": "11 月仅 52 家公司落地约 130 亿元回购贷款，央行再贷款额度使用比例偏低，托市效果有限。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-17/china-s-buyback-push-struggles-to-put-a-floor-under-stocks",
+      "title": "China Stock Bull Sees Up to 15% Upside on Earnings, Valuation",
+      "gist": "瑞银亚太研究主管称 MSCI 中国指数有 10%~15% 上行空间，盈利增长与低估值提升其替代全球市场的吸引力。",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-17/china-stock-bull-ubs-sees-upside-msci-china-index-earnings-valuation",
+      "tier": "strong"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "Asian Stock Rout Eases as State Support Measures Soothe Jitters",
+      "gist": "中国将融资保证金比例下调至 80% 以提振股市流动性；亚股抛售缓和，A 股反转收微涨、恒指小跌。",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-22/china-lowers-margin-requirement-to-80-to-boost-stock-liquidity",
       "tier": "policy"
     },
     {
       "date": "2026-11-27",
-      "title": "China Spurs Biggest Stock Gain Since 2024 on Rare Midday Vow",
-      "gist": "国务院罕见盘中发声明，承诺强化“国家队”作用、引导长期资金入市；指数创两年多最大单日涨幅。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-cabinet-stresses-market-support-in-midday-release",
-      "tier": "policy"
-    },
-    {
-      "date": "2026-11-04",
-      "title": "Hedge Funds Flag Growing Private Credit Risks Amid Rising Rates",
-      "gist": "香港全球金融领袖峰会上，Davidson Kempner 的 CIO 称私募信贷风险已大于公开市场。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-04/hedge-funds-flag-growing-private-credit-risks-amid-rising-rates",
+      "title": "Foreign Funds on Pace for Record Taiwan Stock Exodus in AI Rout",
+      "gist": "11 月外资净卖台股 1.09 万亿新台币，超 10 月的 9940 亿再创纪录，AI 回调重创台股。",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-27/foreign-funds-on-pace-for-record-taiwan-stock-exodus-in-ai-rout",
       "tier": "edge"
     },
     {
-      "date": "2026-11-06",
-      "title": "Asia Hedge Funds, Rich Investors Face Big Losses in AI Rout",
-      "gist": "台湾至香港的杠杆客户遭追缴保证金；香港部分投资者因累沽（累计期权）被迫折价接货。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-06/asia-hedge-funds-rich-investors-face-steep-losses-in-ai-selloff",
+      "date": "2026-11-29",
+      "title": "Hong Kong's Bear Turn Leaves Mega Stock Listings Under Water",
+      "gist": "港股长跌拖累六年最大 IPO 潮：10 宗超 10 亿美元新股中 8 宗破发，中际旭创跌约 39%、立讯跌 21%。",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water",
       "tier": "edge"
     },
     {
-      "date": "2026-11-21",
-      "title": "Taiwan Widens Short Sale Curbs After Shares Plunge on AI Concern",
-      "gist": "台湾全面禁止低于前收盘价的融券卖出，并启动 5000 亿新台币稳定基金入市护盘。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-21/taiwan-bans-short-sales-of-stocks-in-new-move-to-calm-markets",
-      "tier": "edge"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Taiwan Mulls Lowering Margin Requirement to Support Stock Market",
-      "gist": "台交所与 10 家券商紧急会商，拟将最低维持担保比例由 130% 降至 120%。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-22/taiwan-mulls-lowering-margin-requirement-to-support-stock-market",
-      "tier": "edge"
+      "date": "2026-11-16",
+      "title": "Quant Trader's Singapore Profit Surge Mints Two Indian Billionaires",
+      "gist": "HFT 机构 Graviton 新加坡子公司截至 2026 年 3 月财年利润增 166% 至 1.424 亿美元，正扩招全球布局。",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-16/hft-firm-graviton-s-singapore-profit-surge-makes-indian-founders-billionaires",
+      "tier": "background"
     },
     {
       "date": "2026-11-10",
-      "title": "Point72 Sues Fired Quant Analyst It Says Used AI to Steal Code",
-      "gist": "Cubist 起诉前分析师用 Claude、Codex 窃取源码，目标为跳槽竞争对手；量化人才与代码合规风险。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-10/point72-claims-fired-quant-analyst-used-ai-tools-to-steal-code",
+      "title": "RenTech Emerges as Rare Hedge Fund Winner With 6% October Gain",
+      "gist": "文艺复兴 10 月涨 6%，RIEF 年内收益升至 12.3%，为少数躲过 10 月暴跌的大型对冲基金。",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-10/rentech-emerges-as-rare-hedge-fund-winner-with-6-october-gain",
+      "tier": "background"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "Hedge Funds Dump Tech Stocks at One of Fastest Paces on Record",
+      "gist": "对冲基金以接近纪录最快速度净卖全球科技股，单一股票净卖出为四个月最大（高盛 PB 数据）。",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-09/hedge-funds-dump-tech-stocks-at-one-of-fastest-paces-on-record",
+      "tier": "background"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Quants Unwind Bond Shorts as Stock Swoon Drives Traders to Safety",
+      "gist": "趋势跟踪 CTA 把美债空头削减至 9 月峰值约一半，股市抛售推升避险需求（美银模型）。",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-24/trend-followers-dump-bond-shorts-as-stocks-swoon-aids-haven-bids",
       "tier": "background"
     }
   ]
