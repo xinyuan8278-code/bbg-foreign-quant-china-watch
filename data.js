@@ -1,68 +1,40 @@
 /* 当期数据 · 由自动化任务每次运行后覆盖；请勿手工改结构，只换值 */
 window.SCAN_DATA = {
   "meta": {
-    "scanDate": "2026-12-07",
-    "windowStart": "2026-11-07",
-    "windowEnd": "2026-12-07",
-    "updatedAt": "2026-12-07T12:56:34+08:00",
-    "counts": { "total": 8, "strong": 1, "policy": 1, "edge": 2, "background": 4 }
+    "scanDate": "2026-12-09",
+    "windowStart": "2026-11-09",
+    "windowEnd": "2026-12-09",
+    "updatedAt": "2026-12-09T18:32:00+08:00",
+    "counts": { "total": 4, "strong": 0, "policy": 1, "edge": 2, "background": 1 }
   },
-  "summary": "本期仍无外资机构在华扩张动作：中国下调融资保证金至 80% 托底，外资 11 月创纪录抛售台股，亚洲 HFT 把增量放在新加坡。",
+  "summary": "本期无外资量化在岸新动作：政治局重申完善股市稳定机制，非银融资转紧，人员与资金增量仍落在香港家办而非在岸量化。",
   "items": [
     {
-      "date": "2026-11-17",
-      "title": "China Stock Bull Sees Up to 15% Upside on Earnings, Valuation",
-      "gist": "瑞银亚太研究主管称 MSCI 中国指数有 10%~15% 上行空间，盈利增长与低估值提升其替代全球市场的吸引力。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-17/china-stock-bull-ubs-sees-upside-msci-china-index-earnings-valuation",
-      "tier": "strong"
-    },
-    {
-      "date": "2026-11-22",
-      "title": "Asian Stock Rout Eases as State Support Measures Soothe Jitters",
-      "gist": "中国将融资保证金比例下调至 80% 以提振股市流动性；亚股抛售缓和，A 股反转收微涨、恒指小跌。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-22/china-lowers-margin-requirement-to-80-to-boost-stock-liquidity",
+      "date": "2026-12-07",
+      "title": "China Vows Support for Stocks, Property as Xi Turns Cautious",
+      "gist": "政治局会议读本称将完善股市稳定机制、重申支持股市与楼市，宏观政策保持基本稳定；习近平对明年展望显谨慎。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
       "tier": "policy"
     },
     {
-      "date": "2026-11-27",
-      "title": "Foreign Funds on Pace for Record Taiwan Stock Exodus in AI Rout",
-      "gist": "11 月外资净卖台股 1.09 万亿新台币，超 10 月的 9940 亿再创纪录，AI 回调重创台股。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/foreign-funds-on-pace-for-record-taiwan-stock-exodus-in-ai-rout",
+      "date": "2026-12-01",
+      "title": "Hong Kong’s Family Offices Emerge as Hotbed for Deals, Hiring",
+      "gist": "香港家办正扩充投资团队并对外募资，蓝池资本等向对冲基金、私募传统阵地延伸，交易与招聘活动升温。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/hong-kong-family-offices-challenge-private-equity-in-race-for-capital",
       "tier": "edge"
     },
     {
-      "date": "2026-11-29",
-      "title": "Hong Kong's Bear Turn Leaves Mega Stock Listings Under Water",
-      "gist": "港股长跌拖累六年最大 IPO 潮：10 宗超 10 亿美元新股中 8 宗破发，中际旭创跌约 39%、立讯跌 21%。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water",
+      "date": "2026-12-01",
+      "title": "China Broader Market, Bank Funding Rate Gap Hits Five-Month High",
+      "gist": "12月1日非银与银行隔夜融资成本差扩至约14个基点、创6月以来新高，货基与券商把现金留于同业存款、回购融出收缩。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-broader-market-bank-funding-rate-gap-hits-five-month-high",
       "tier": "edge"
     },
     {
-      "date": "2026-11-16",
-      "title": "Quant Trader's Singapore Profit Surge Mints Two Indian Billionaires",
-      "gist": "HFT 机构 Graviton 新加坡子公司截至 2026 年 3 月财年利润增 166% 至 1.424 亿美元，正扩招全球布局。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-16/hft-firm-graviton-s-singapore-profit-surge-makes-indian-founders-billionaires",
-      "tier": "background"
-    },
-    {
-      "date": "2026-11-10",
-      "title": "RenTech Emerges as Rare Hedge Fund Winner With 6% October Gain",
-      "gist": "文艺复兴 10 月涨 6%，RIEF 年内收益升至 12.3%，为少数躲过 10 月暴跌的大型对冲基金。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-10/rentech-emerges-as-rare-hedge-fund-winner-with-6-october-gain",
-      "tier": "background"
-    },
-    {
-      "date": "2026-11-09",
-      "title": "Hedge Funds Dump Tech Stocks at One of Fastest Paces on Record",
-      "gist": "对冲基金以接近纪录最快速度净卖全球科技股，单一股票净卖出为四个月最大（高盛 PB 数据）。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-09/hedge-funds-dump-tech-stocks-at-one-of-fastest-paces-on-record",
-      "tier": "background"
-    },
-    {
-      "date": "2026-11-24",
-      "title": "Quants Unwind Bond Shorts as Stock Swoon Drives Traders to Safety",
-      "gist": "趋势跟踪 CTA 把美债空头削减至 9 月峰值约一半，股市抛售推升避险需求（美银模型）。",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-24/trend-followers-dump-bond-shorts-as-stocks-swoon-aids-haven-bids",
+      "date": "2026-12-02",
+      "title": "Hedge Fund Coatue Rises 5% In November to Defy Wider Market Drop",
+      "gist": "Coatue 旗舰对冲基金 11 月涨 5.1%、年内升至 18.7%，连续两月逆市走强，跑赢 Tiger Cubs 同业。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-02/hedge-fund-coatue-rises-5-in-november-to-defy-wider-market-drop",
       "tier": "background"
     }
   ]
