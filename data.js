@@ -1,41 +1,34 @@
 /* 当期数据 · 由自动化任务每次运行后覆盖；请勿手工改结构，只换值 */
 window.SCAN_DATA = {
   "meta": {
-    "scanDate": "2026-12-09",
-    "windowStart": "2026-11-09",
-    "windowEnd": "2026-12-09",
-    "updatedAt": "2026-12-09T18:32:00+08:00",
-    "counts": { "total": 4, "strong": 0, "policy": 1, "edge": 2, "background": 1 }
+    "scanDate": "2026-12-11",
+    "windowStart": "2026-11-11",
+    "windowEnd": "2026-12-11",
+    "updatedAt": "2026-12-11T09:06:00+08:00",
+    "counts": { "total": 3, "strong": 1, "policy": 1, "edge": 1, "background": 0 }
   },
-  "summary": "本期无外资量化在岸新动作：政治局重申完善股市稳定机制，非银融资转紧，人员与资金增量仍落在香港家办而非在岸量化。",
+  "summary": "监管直接约束量化成为本期主线：交易所电话告诫减卖、否则限账户；融资保证金降至80%推动杠杆资金快增，外资在岸扩张仍无新动作。",
   "items": [
     {
-      "date": "2026-12-07",
-      "title": "China Vows Support for Stocks, Property as Xi Turns Cautious",
-      "gist": "政治局会议读本称将完善股市稳定机制、重申支持股市与楼市，宏观政策保持基本稳定；习近平对明年展望显谨慎。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo",
+      "date": "2026-12-01",
+      "title": "China Warned Funds Against Heavy Selling After Stock Market Rout",
+      "gist": "知情人士称，交易所近几周多次电话要求量化、保险等资管机构减少卖出，否则或限制交易账户；对量化净卖出仅有模糊指引。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout",
+      "tier": "strong"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "China’s Leveraged Stock Bets Jump Most in 2 Years on Policy Aid",
+      "gist": "11月30日最低保证金比例由100%降至80%后，沪深两市融资余额周一增2.7%，为2024年10月8日以来最快。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-stock-margin-purchases-rise-at-fastest-pace-since-2024",
       "tier": "policy"
     },
     {
       "date": "2026-12-01",
-      "title": "Hong Kong’s Family Offices Emerge as Hotbed for Deals, Hiring",
-      "gist": "香港家办正扩充投资团队并对外募资，蓝池资本等向对冲基金、私募传统阵地延伸，交易与招聘活动升温。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/hong-kong-family-offices-challenge-private-equity-in-race-for-capital",
+      "title": "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus",
+      "gist": "内房股盘中急涨，彭博行业指数一度升5.3%，融创涨逾37%、万科H股升16%；无明确催化剂，部分归因政策预期与板块轮动。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
       "tier": "edge"
-    },
-    {
-      "date": "2026-12-01",
-      "title": "China Broader Market, Bank Funding Rate Gap Hits Five-Month High",
-      "gist": "12月1日非银与银行隔夜融资成本差扩至约14个基点、创6月以来新高，货基与券商把现金留于同业存款、回购融出收缩。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-broader-market-bank-funding-rate-gap-hits-five-month-high",
-      "tier": "edge"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Hedge Fund Coatue Rises 5% In November to Defy Wider Market Drop",
-      "gist": "Coatue 旗舰对冲基金 11 月涨 5.1%、年内升至 18.7%，连续两月逆市走强，跑赢 Tiger Cubs 同业。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-02/hedge-fund-coatue-rises-5-in-november-to-defy-wider-market-drop",
-      "tier": "background"
     }
   ]
 };
