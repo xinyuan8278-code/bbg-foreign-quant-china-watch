@@ -1,33 +1,54 @@
 /* 当期数据 · 由自动化任务每次运行后覆盖；请勿手工改结构，只换值 */
 window.SCAN_DATA = {
   "meta": {
-    "scanDate": "2026-12-11",
-    "windowStart": "2026-11-11",
-    "windowEnd": "2026-12-11",
-    "updatedAt": "2026-12-11T09:06:00+08:00",
-    "counts": { "total": 3, "strong": 1, "policy": 1, "edge": 1, "background": 0 }
+    "scanDate": "2026-12-14",
+    "windowStart": "2026-11-14",
+    "windowEnd": "2026-12-14",
+    "updatedAt": "2026-12-14T12:40:00+08:00",
+    "counts": { "total": 6, "strong": 1, "policy": 3, "edge": 2, "background": 0 }
   },
-  "summary": "监管直接约束量化成为本期主线：交易所电话告诫减卖、否则限账户；融资保证金降至80%推动杠杆资金快增，外资在岸扩张仍无新动作。",
+  "summary": "跨境价格与规则成为主线：离岸人民币对冲需求升温、沪铜近月再度逼空；港府通过对冲基金税务豁免，外资量化在岸扩张仍无新报道。",
   "items": [
     {
-      "date": "2026-12-01",
-      "title": "China Warned Funds Against Heavy Selling After Stock Market Rout",
-      "gist": "知情人士称，交易所近几周多次电话要求量化、保险等资管机构减少卖出，否则或限制交易账户；对量化净卖出仅有模糊指引。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout",
+      "date": "2026-12-06",
+      "title": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
+      "gist": "海外交易员加大对离岸人民币进一步下跌的对冲，11月看跌美元兑人民币期权较看涨多出133亿美元，为去年4月以来最大差距。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
       "tier": "strong"
     },
     {
-      "date": "2026-12-01",
-      "title": "China’s Leveraged Stock Bets Jump Most in 2 Years on Policy Aid",
-      "gist": "11月30日最低保证金比例由100%降至80%后，沪深两市融资余额周一增2.7%，为2024年10月8日以来最快。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-stock-margin-purchases-rise-at-fastest-pace-since-2024",
+      "date": "2026-12-09",
+      "title": "Chinese Stocks Seek Fresh Catalyst From Key Economic Meeting",
+      "gist": "投资者预期中央经济工作会议将重申稳股市承诺、但对大规模刺激期望降温，或另出2027年促增长措施确保内需回升。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/chinese-stocks-seek-fresh-catalyst-from-key-economic-meeting",
       "tier": "policy"
     },
     {
-      "date": "2026-12-01",
-      "title": "Chinese Property Stocks Soar as Traders Eye Fresh Stimulus",
-      "gist": "内房股盘中急涨，彭博行业指数一度升5.3%，融创涨逾37%、万科H股升16%；无明确催化剂，部分归因政策预期与板块轮动。",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-property-stocks-soar-as-traders-eye-fresh-stimulus",
+      "date": "2026-12-07",
+      "title": "China Copper Spread Flares Again in Warning of Tight Market",
+      "gist": "沪铜12月合约较1月升水约7500元/吨，短期紧张重现；上月历史性逼空曾触发交易所罕见干预，近月价差一度达1.4万元/吨。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-copper-spread-flares-again-in-warning-of-tight-market",
+      "tier": "policy"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "China Curbs Cross-Border Gambling to Stem Capital Flight",
+      "gist": "新规对跨境赌博高额下注者临时限制出境，并收紧对流向境外资金的审查，作为遏制资本外流的一部分，违规平台最高罚100万元。",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-cracks-down-on-cross-border-betting-to-curb-capital-flight",
+      "tier": "policy"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Hong Kong Passes Tax Break Bill in Big Win for Hedge Funds",
+      "gist": "立法会通过税务豁免法案，资管高管若能证明自2025年4月1日起对具体组合的贡献，相关绩效收入可免税，意在吸引全球资管机构。",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/hong-kong-passes-tax-break-bill-in-major-boost-for-hedge-funds",
+      "tier": "edge"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Hong Kong Hedge Fund Tax Breaks Offer Win for Pod Shop Stars",
+      "gist": "港府拟将部分对冲基金税收优惠与单一组合业绩挂钩、而非基金整体回报，草案条款明确针对多经理/多策略基金。",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-24/hong-kong-s-hedge-fund-tax-breaks-offer-boon-for-pod-shop-stars",
       "tier": "edge"
     }
   ]
