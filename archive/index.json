@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-14T12:39:33+08:00",
+  "generatedAt": "2026-12-16T17:46:54+08:00",
   "items": [
+    {
+      "date": "2026-12-16",
+      "windowStart": "2026-11-16",
+      "windowEnd": "2026-12-16",
+      "total": 3,
+      "strong": 0,
+      "policy": 1,
+      "edge": 0,
+      "background": 2,
+      "summary": "本期无外资量化在岸扩张或撤退报道；中投暂停对美私募新出资，全球量化机构加快策略重开与永续合约布局。",
+      "file": "archive/2026-12-16.js"
+    },
     {
       "date": "2026-12-14",
       "windowStart": "2026-11-14",
