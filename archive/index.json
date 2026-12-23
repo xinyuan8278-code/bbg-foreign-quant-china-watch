@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-16T17:46:54+08:00",
+  "generatedAt": "2026-12-23T20:26:52+08:00",
   "items": [
+    {
+      "date": "2026-12-23",
+      "windowStart": "2026-11-23",
+      "windowEnd": "2026-12-23",
+      "total": 6,
+      "strong": 2,
+      "policy": 2,
+      "edge": 1,
+      "background": 1,
+      "summary": "量化私募Baiont Quant创始人冯骥的AI初创将发操作系统内核；阿布扎比基金持股华为服务器子公司拟深上市；证监会追回196亿元占款，上期所再出手干预铜市。",
+      "file": "archive/2026-12-23.js"
+    },
     {
       "date": "2026-12-16",
       "windowStart": "2026-11-16",
