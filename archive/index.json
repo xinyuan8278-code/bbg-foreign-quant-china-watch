@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-23T20:26:52+08:00",
+  "generatedAt": "2026-12-25T09:18:19+08:00",
   "items": [
+    {
+      "date": "2026-12-25",
+      "windowStart": "2026-11-25",
+      "windowEnd": "2026-12-25",
+      "total": 13,
+      "strong": 4,
+      "policy": 2,
+      "edge": 4,
+      "background": 3,
+      "summary": "全球资金加码中国量化，阿布扎比投资局、CPPIB现身；桥水中国转亏谋新工具；华尔街押注中国股市再落空。",
+      "file": "archive/2026-12-25.js"
+    },
     {
       "date": "2026-12-23",
       "windowStart": "2026-11-23",
