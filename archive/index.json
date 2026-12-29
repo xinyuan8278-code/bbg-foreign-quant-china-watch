@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-25T09:18:19+08:00",
+  "generatedAt": "2026-12-29T08:40:49+08:00",
   "items": [
+    {
+      "date": "2026-12-29",
+      "windowStart": "2026-11-29",
+      "windowEnd": "2026-12-29",
+      "total": 17,
+      "strong": 2,
+      "policy": 7,
+      "edge": 7,
+      "background": 1,
+      "summary": "央行警示债市风险、国家队ETF规模创新高；PAG拟设基金收购万科资产，外资私募仍布局中国。",
+      "file": "archive/2026-12-29.js"
+    },
     {
       "date": "2026-12-25",
       "windowStart": "2026-11-25",

@@ -52,3 +52,10 @@
 - 发布：publish 一次成功（git push exit 0，未走 REST 兜底）；Pages builds/latest=built，线上 data.js 已核验 scanDate 2026-12-23 / total 6。
 - 归档 archive/2026-12-23.js + index.json（7 期）；6 条链接已追加进 seen_links.md（现 46 行）。
 - 判定口径备忘：外资机构持股/入股中国资产按 A+D 归强命中；交易所干预类归政策侧；港澳/离岸产品归边缘。
+
+## 2026-12-25（第 8 期）
+- 本期 WebSearch 全域异常（524/503 频发、且 allowed_domains 被忽略返回非彭博结果）；改用 **WebFetch 直取彭博站内搜索** `https://www.bloomberg.com/search?query=<词>&sort=published`（16 组指定查询 + 约 15 组补充），逐篇拿到标题/日期/URL/导语。该通道稳定可用，后续可作主力或兜底。
+- 结果：新增入池 13 条（强命中 4 / 政策侧 2 / 边缘 4 / 背景 3）。强命中=华尔街押注中国股市再落空（12-20）、中国量化获阿布扎比投资局与 CPPIB 出资（12-08）、桥水中国转亏拟推新工具（12-04）、美方警告在华营商风险（11-30）。
+- 发布：publish.py 校验通过并已 git commit，但 git push 三次失败 → **走 REST 兜底成功（e6e1e7a）**；Pages builds/latest=built，线上 data.js 已核验 scanDate 2026-12-25 / total 13。
+- 关键收尾动作：REST 兜底后本地 commit sha(18d9990) 与远端(e6e1e7a) 分叉 → 已 `git fetch origin && git reset --hard origin/main` 对齐，避免下期 push 被拒。**凡是走了 REST 兜底，都要做这一步。**
+- 归档 archive/2026-12-25.js + index.json（8 期）；13 条链接已追加 seen_links.md（现 59 行）。
