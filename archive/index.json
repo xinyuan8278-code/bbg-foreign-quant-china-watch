@@ -1,6 +1,18 @@
 {
-  "generatedAt": "2026-12-29T08:40:49+08:00",
+  "generatedAt": "2026-12-30T09:09:30+08:00",
   "items": [
+    {
+      "date": "2026-12-30",
+      "windowStart": "2026-11-30",
+      "windowEnd": "2026-12-30",
+      "total": 8,
+      "strong": 0,
+      "policy": 4,
+      "edge": 3,
+      "background": 1,
+      "summary": "本期无外资量化在岸新动向；政策侧涉跨境税务、数据规则与美方对华清单调整，港铁首发熊猫债。",
+      "file": "archive/2026-12-30.js"
+    },
     {
       "date": "2026-12-29",
       "windowStart": "2026-11-29",

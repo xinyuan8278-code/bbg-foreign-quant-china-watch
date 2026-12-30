@@ -59,3 +59,10 @@
 - 发布：publish.py 校验通过并已 git commit，但 git push 三次失败 → **走 REST 兜底成功（e6e1e7a）**；Pages builds/latest=built，线上 data.js 已核验 scanDate 2026-12-25 / total 13。
 - 关键收尾动作：REST 兜底后本地 commit sha(18d9990) 与远端(e6e1e7a) 分叉 → 已 `git fetch origin && git reset --hard origin/main` 对齐，避免下期 push 被拒。**凡是走了 REST 兜底，都要做这一步。**
 - 归档 archive/2026-12-25.js + index.json（8 期）；13 条链接已追加 seen_links.md（现 59 行）。
+
+## 2026-12-29（第 9 期）
+- 检索：WebSearch 基本失效（16 组指定查询几乎全 0 条，仅 "quant fund" 返回 1 条旧结果）；全程改用 WebFetch 彭博站内搜索 `https://www.bloomberg.com/search?query=<词>&sort=published`（约 20 组短查询），稳定可用，偶发一次机器人拦截。**以后直接用该通道为主。**
+- 结果：新增入池 17 条（强命中 2 / 政策侧 7 / 边缘 7 / 背景 1）。强命中=PAG 拟设基金收购万科购物中心平台（12-22）、海湾资本对华私募投资上升（12-08 视频）；政策侧=央行警示债市风险（12-25）、国家队 ETF 规模创纪录（12-22）、证券业协会倡议平准基金协同（12-27）、收紧企业支付管控（12-28）、地产富豪离岸财富补税（12-23）、2027 加快财政支出（12-25）、光伏电池产能调控（12-26）。
+- 发布：git push 三次失败（schannel 吊销检查失败 + 连接超时）→ **REST 兜底成功（505c7cc）**；Pages builds/latest=built（约 43 秒）；线上 data.js 已核验 scanDate 2026-12-29 / total 17。
+- 注意：本期 `git fetch origin` 也失败（github:443 不通），无法 reset 对齐远端；本地 commit 与远端分叉未消除，但下次仍可走 REST 兜底，不影响发布。若网络恢复应补做 `git fetch origin && git reset --hard origin/main`。
+- 归档 archive/2026-12-29.js + index.json（9 期）；17 条链接已追加 seen_links.md（现 76 行）。
